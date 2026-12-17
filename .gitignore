@@ -1,0 +1,27 @@
+# Data and outputs
+data/
+results/*
+*.nwb
+*.h5
+*.pkl
+*.npz
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+
+# Secrets and logs
+.env
+*.log
+wandb/
